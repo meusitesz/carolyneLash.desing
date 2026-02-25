@@ -1,0 +1,101 @@
+.formulario-pai {
+  text-align: center;
+  padding: 2rem;
+  font-style: italic;
+  list-style-type: none;
+}
+p {
+  font-weight: bold;
+}
+.grupo-dados {
+  border: 2px solid #8a6e2f; /* Borda customizada */
+  border-radius: 8px; /* Cantos arredondados */
+  padding: 15px; /* Espaçamento interno */
+  margin-bottom: 20px; /* Espaço entre fieldsets */
+  background-color: #f9f9f9; /* Cor de fundo */
+}
+.grupo-dados legend {
+  color: #8a6e2f; /* Cor do título */
+  font-weight: bold; /* Título em negrito */
+  padding: 0 10px; /* Espaçamento da legenda */
+}
+
+.formulario {
+  display: inline-block;
+}
+
+input {
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 5px;
+  margin: 2px;
+}
+input[type="radio"] {
+  accent-color: black;
+}
+#masculino[type="radio"] {
+  accent-color: blue;
+}
+#feminino[type="radio"] {
+  accent-color: rgb(189, 140, 148);
+}
+select {
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 5px;
+  margin: 2px;
+}
+
+button {
+  background-color: #002a42;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+hr {
+  width: 180px;
+  border: none;
+  height: 2px;
+  background-color: #8a6e2f;
+  border-radius: 2px;
+  margin: 10px auto;
+}
+
+@media screen and (min-width: 768px) {
+  .formulario {
+    font-size: 2rem;
+  }
+}
+@media screen and (min-width: 1280px) {
+  .formulario {
+    font-size: 3rem;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .formulario {
+    font-size: 3.5rem;
+  }
+  input[type="radio"] {
+    transform: scale(2.5); /* Aumenta o tamanho em 50% */
+    margin: 10px; /* Ajusta o espaçamento após aumentar */
+  }
+  input {
+    font-size: 2rem;
+  }
+  select {
+    font-size: 2rem;
+  }
+  button {
+    font-size: 1rem;
+    padding: 20px 60px;
+    font-style: italic;
+    font-weight: bold;
+  }
+}

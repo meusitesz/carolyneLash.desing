@@ -1,0 +1,43 @@
+.rodape {
+  align-items: center;
+  justify-content: center;
+  font-style: italic;
+  text-align: center;
+}
+h2 {
+  margin-bottom: 1rem;
+}
+.rodape__list {
+  display: flex;
+  gap: 1rem;
+  list-style-type: none;
+  font-size: 1rem;
+  justify-content: center;
+}
+.rodape__hr {
+  height: 3px; /* Altura da linha */
+  background-color: #8a6e2f; /* Cor da linha */
+  border: none; /* Remove a borda 3D padrão */
+  width: 50%; /* Largura da linha */
+  margin: 20px auto;
+}
+.rodape__link {
+  text-decoration: none;
+  color: #8a6e2f;
+}
+.rodape_logo {
+  color: #8a6e2f;
+}
+
+.img__rodape {
+  width: 3rem;
+}
+.img__rodape:hover {
+  transform: scale(1.05);
+}
+.rodape__final {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+}

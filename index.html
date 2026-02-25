@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lash carol</title>
+    <link rel="stylesheet" href="stilos/style.css">
+    <link rel="shortcut icon" href="img/favicon/favicon.io.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="cabecalho-principal">
+            <div class="img-logo-pai">
+                <h2>Carolayne</h2>
+               <img class="img-logo" src="img/logo LD.png" alt="logo-lash"> 
+               <h2>Brito</h2>
+            </div>
+            <div class="links__link">
+                <nav>
+                    <ul class="ul_pai_link">
+                        <li class="link-cabecalho"> <a class="link-cabecalho-2" id="agendamento" href="index.html">Agendamento</a></li>
+                        <li class="link-cabecalho"> <a class="link-cabecalho-2" id="contato" href="contato.html"> Contato</a></li>
+                        <li class="link-cabecalho"> <a class="link-cabecalho-2" id="servico" href="servico.html">Serviços</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section class="Informacoes">
+        <div class="Informacoes_pai">
+            <h2>Você ainda mais linda !</h2>
+            <p>Quer realçar a beleza do seu olhar,além de acordar pronta todos os dias?</p>
+        </div>
+    </section>
+     <section class="formulario-pai" >
+         <form class="formulario" id="form" onsubmit="sendToWhatsApp(event)">
+        <fieldset class="grupo-dados">
+            <legend>Informações do Agendamento</legend>
+
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo"> <br><br>
+
+            <label for="telefone">Telefone para Contato:</label>
+            <input type="tel" id="telefone" name="telefone" required placeholder="(DDD) 99999-9999"><br><br>
+
+            <label for="data_nascimento">Data Nascimento:</label>
+            <input type="date" id="data_nascimento" name="data_nascimento"><br><br>
+
+            <label>Gênero:</label><br>
+            <input type="radio" id="masculino" name="genero" value="Masculino">
+            <label for="masculino">Masculino</label><br>
+            <input type="radio" id="feminino" name="genero" value="Feminino">
+            <label for="feminino">Feminino</label><br><hr>
+
+            <p>Horário de serviços disponível das 08:00 às 22:00</p><br>
+            <label for="timer">Horário Desejado:</label>
+            <input type="time" id="timer" name="timer"><br><br>
+
+            <label for="local">Local de atendimento:</label>
+            <select id="local" name="local">
+                <option value="Estúdio de Beleza">Estúdio de Beleza</option>
+                <option value="Domicílio">Domicílio</option>
+            </select><br><br>
+
+            <label for="endereco">Seu Endereço:</label>
+            <input type="text" id="endereco" name="endereco" required placeholder="Bairro/Rua/Número"><br><br>
+
+            <label for="servicos">Escolha seu serviço:</label>
+            <select id="servicos" name="servicos">
+                <option value="Extensão de Cílios">Extensão de Cílios</option>
+                <option value="Design de Sobrancelhas com Henna">Design de Sobrancelhas com Henna</option>
+                <option value="Maquiagem Social">Maquiagem Social</option>
+                <option value="Depilação">Depilação</option>
+                <option value="Spa dos Lábios">Spa dos Lábios</option>
+            </select><br><br>
+
+            <label for="option">Volumes:</label>
+            <select id="option" name="option">
+                <option value="Volume Clássico">Volume Clássico</option>
+                <option value="Volume Brasileiro 2D">Volume Brasileiro 2D</option>
+                <option value="Volume Francês 3D">Volume Francês 3D</option>
+                <option value="Volume Árabe 4D">Volume Árabe 4D</option>
+                <option value="Volume Egípcio 5D">Volume Egípcio 5D</option>
+                <option value="Mega Volume">Mega Volume</option>
+            </select><br><br>
+
+            <label>Pagamento será realizado via:</label><br>
+            <input type="radio" id="cartao" name="pagamento" value="Cartão">
+            <label for="cartao">💳 Cartão</label><br>
+            <input type="radio" id="dinheiro" name="pagamento" value="Dinheiro">
+            <label for="dinheiro">💸 Dinheiro</label><br>
+            <input type="radio" id="pix" name="pagamento" value="Pix">
+            <label for="pix">📲 Pix</label><br><hr><br>
+
+            <button type="submit">Enviar</button>
+        </fieldset>
+    </form>
+     <script>
+    function sendToWhatsApp(event) {
+        event.preventDefault();
+
+        const nome = document.getElementById("nome").value;
+        const telefone = document.getElementById("telefone").value;
+        const nascimento = document.getElementById("data_nascimento").value;
+        const genero = document.querySelector('input[name="genero"]:checked')?.value || "";
+        const horario = document.getElementById("timer").value;
+        const local = document.getElementById("local").value;
+        const endereco = document.getElementById("endereco").value;
+        const servico = document.getElementById("servicos").value;
+        const volume = document.getElementById("option").value;
+        const pagamento = document.querySelector('input[name="pagamento"]:checked')?.value || "";
+
+        const mensagem = `📋 *Novo Agendamento* \n
+👤 Nome: ${nome}
+📞 Telefone: ${telefone}
+🎂 Data de Nascimento: ${nascimento}
+⚧ Gênero: ${genero}
+⏰ Horário: ${horario}
+📍 Local: ${local}
+🏠 Endereço: ${endereco}
+💅 Serviço: ${servico}
+✨ Volume: ${volume}
+💳 Pagamento: ${pagamento}`;
+
+        // Substitua pelo número que vai receber os agendamentos
+        const numeroWhatsApp = "5583986401789"; 
+
+        const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+        window.open(url, "_blank");
+    }
+    </script>
+
+     </section>
+     <footer>
+        
+  <div class="rodape">
+  
+       <nav>
+        <ul class="rodape__list">
+            <li ><a class="rodape__link"  href="index.html">Home</a></li>
+            <li ><a class="rodape__link" href="contato.html">Contato</a> </li>
+            <li ><a class="rodape__link"href="servico.html">Serviços</a></li>
+        </ul>
+    </nav>
+  
+    <hr class="rodape__hr">
+      <div class="rodape__final">
+     <h2 class="rodape_logo">©2026 Carolayne Brito.</h2> <a href="https://wa.me/5583986401789"> <img class="img__rodape" src="../img/logo dourado.png" alt=""> </a> 
+     
+     </div>
+     <p>todos os direitos reservados</p>
+  </div>
+
+     </footer>
+</body>
+</html>

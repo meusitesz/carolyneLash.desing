@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Serviços - Carolyne Brito</title>
+    <link rel="stylesheet" href="stilos/style.css">
+    <link rel="shortcut icon" href="favicon.io.ico" type="image/x-icon">
+</head>
+<body>
+    <section id="meus-servicos">
+        <h2>Meus Serviços</h2>
+        <div class="carrossel">
+            <div class="carrossel-imagens">
+                <div class="carrossel-item" onclick="openModal(0)">
+                    <img src="img/servicos/foto 1.jpg" alt="Serviço 1">
+                    <h2>Clássico </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(1)">
+                    <img src="img/servicos/foto 2.jpg" alt="Serviço 2">
+                    <h2>Egipcio 3D </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(2)">
+                    <img src="img/servicos/foto 3.jpg" alt="Serviço 3">
+                    <h2>Mega Volume </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(3)">
+                    <img src="img/servicos/foto 4.jpg" alt="Serviço 4">
+                    <h2>Brasileiro </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(4)">
+                    <img src="img/servicos/foto5.jpg" alt="Serviço 5">
+                    <h2>Egipcio 5D </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(5)">
+                    <img src="img/servicos/foto 6.jpg" alt="Serviço 6">
+                    <h2>4D </h2>
+                </div>
+            </div>
+        </div>
+        <div class="carrossel">
+            <div class="carrossel-imagens">
+                <div class="carrossel-item" onclick="openModal(6)">
+                    <img src="img/servicos/outro1.jpg" alt="Serviço 7">
+                    <h2>Extensão </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(7)">
+                    <img src="img/servicos/outro2.jpg" alt="Serviço 8">
+                    <h2>Renna </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(8)">
+                    <img src="img/servicos/outro3.jpg" alt="Serviço 9">
+                    <h2>Maquiagem </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(9)">
+                    <img src="img/servicos/outro4.jpg" alt="Serviço 10">
+                    <h2>Depilação Intima </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(10)">
+                    <img src="img/servicos/outro5.jpg" alt="Serviço 11">
+                    <h2>Depilação </h2>
+                </div>
+                <div class="carrossel-item" onclick="openModal(11)">
+                    <img src="img/servicos/outro6.jpg" alt="Serviço 12">
+                    <h2>Spa dos lábios </h2>
+                </div>
+            </div>
+        </div>
+    </section>
+    <a href="index.html" class="btn-voltar">Voltar para a Página Inicial</a>
+
+    <!-- Modal para visualização em tela cheia -->
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <a class="prev" onclick="changeImage(-1)">&#10094;</a>
+        <a class="next" onclick="changeImage(1)">&#10095;</a>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+<P>&copy;<i>2025 Carolayne brito</i></P>
+</html>

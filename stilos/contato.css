@@ -1,0 +1,87 @@
+.contato {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+.card_pai {
+  width: 10rem;
+  border: 2px solid   #8a6e2f;
+  border-radius: 10px;
+  text-align: center;
+  font-style: italic;
+  justify-content: center;
+}
+.text__titulo {
+  text-decoration: none;
+  color: #000000;
+}
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.social {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+.logo_instagram {
+  width: 2rem;
+  margin-top: 0.5rem;
+}
+.img__lash {
+  width: 7rem;
+  border-radius: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.titulo_sobre {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.redes_sociais {
+  margin-top: 0.5rem;
+}
+
+.link__sobre {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.4rem;
+}
+
+.links {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin: 0.4rem;
+}
+.links:hover {
+  transform: scale(1.05);
+}
+
+.img__sociais {
+  width: 8rem;
+  padding-top: 1rem;
+}
+
+.img__localizacao {
+  display: flex;
+  width: 6rem;
+  justify-content: center;
+}
+
+.btn-voltar {
+  display: flex;
+  width: 0.5rem;
+  margin: 2rem auto;
+  padding: 0.8rem 1.5rem;
+  background: #002a42;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}

@@ -1,0 +1,97 @@
+.cabecalho-principal {
+  width: 100%;
+  background-color: #ffffff;
+  /* background: radial-gradient(
+    ellipse farthest-corner at right bottom,
+    #fedb37 0%,
+    #fdb931 8%,
+    #9f7928 30%,
+    #8a6e2f 40%,
+    transparent 80%
+  ); */
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  color: #493609;
+}
+
+.img-logo-pai {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  font-style: italic;
+  margin: auto;
+}
+.img-logo {
+  width: 7rem;
+  border-radius: 32px;
+}
+
+.link-cabecalho {
+  list-style-type: none;
+  font-style: italic;
+}
+.link-cabecalho-2 {
+  text-decoration: none;
+  color: #493609;
+  display: inline-block; /* Garante que o efeito funcione corretamente */
+}
+
+.ul_pai_link {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: auto;
+  padding: 2rem;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 700;
+  list-style-type: none;
+}
+#agendamento:hover {
+  transform: scale(1.05);
+}
+
+#contato:hover {
+  transform: scale(1.05);
+}
+#servico:hover {
+  transform: scale(1.05);
+}
+@media screen and (min-width: 768px) {
+  .cabecalho-principal {
+    justify-content: space-around;
+  }
+  .link-cabecalho-2 {
+    font-size: 28px;
+    font-family: cursive;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .cabecalho-principal {
+    justify-content: space-around;
+  }
+  .link-cabecalho-2 {
+    font-size: 28px;
+    font-family: cursive;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .cabecalho-principal {
+    justify-content: space-around;
+  }
+
+  .ul_pai_link {
+    gap: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .link-cabecalho-2 {
+    font-size: 28px;
+    font-family: cursive;
+  }
+}

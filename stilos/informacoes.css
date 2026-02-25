@@ -1,0 +1,12 @@
+.Informacoes {
+  color: #8a6e2f;
+  font-style: italic;
+}
+
+.Informacoes_pai {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  text-align: center;
+}
